@@ -1,11 +1,5 @@
 import React from "react";
-import {
-  Box,
-  Typography,
-  Paper,
-  Grid,
-  Button,
-} from "@mui/material";
+import { Box, Typography, Paper, Grid, Button } from "@mui/material";
 import CategoryIcon from "@mui/icons-material/Category";
 import InventoryIcon from "@mui/icons-material/Inventory";
 import ShoppingCartIcon from "@mui/icons-material/ShoppingCart";
@@ -17,9 +11,21 @@ const MainDashboard = () => {
   const navigate = useNavigate();
 
   const statCards = [
-    { label: "Categories", value: "0", icon: <CategoryIcon sx={{ fontSize: 40 }} /> },
-    { label: "Products", value: "0", icon: <InventoryIcon sx={{ fontSize: 40 }} /> },
-    { label: "Orders", value: "0", icon: <ShoppingCartIcon sx={{ fontSize: 40 }} /> },
+    {
+      label: "Categories",
+      value: "0",
+      icon: <CategoryIcon sx={{ fontSize: 40 }} />,
+    },
+    {
+      label: "Products",
+      value: "0",
+      icon: <InventoryIcon sx={{ fontSize: 40 }} />,
+    },
+    {
+      label: "Orders",
+      value: "0",
+      icon: <ShoppingCartIcon sx={{ fontSize: 40 }} />,
+    },
   ];
 
   const quickActions = [
